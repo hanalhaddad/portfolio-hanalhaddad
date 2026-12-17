@@ -202,10 +202,10 @@
     return `
       <header class="cs-header">
         <a class="logo" href="#" data-close aria-label="Back to all work"><img src="assets/Logo/logo.png" alt="Hana Haddad"></a>
-        <nav class="site-nav" aria-label="Contact">
+        <nav class="site-nav" aria-label="Main">
+          <a href="about.html">About</a>
           <a href="https://www.linkedin.com/in/hanalhaddad/" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://www.behance.net/hanahaddad" target="_blank" rel="noopener">Behance</a>
-          <a href="mailto:hana.haddad@nyu.edu">Email</a>
         </nav>
       </header>
       <article class="cs">

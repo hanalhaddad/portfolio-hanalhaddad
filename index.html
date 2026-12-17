@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hana Haddad | Learning Designer &amp; Strategist</title>
+  <meta name="description" content="Strategist turned learning designer building end-to-end learning programs for corporations, higher education institutions, and multilateral organizations. Based in New York City.">
+  <meta property="og:title" content="Hana Haddad | Learning Designer &amp; Strategist">
+  <meta property="og:description" content="Learning design and strategy work by Hana Haddad, based in New York City.">
+  <meta property="og:image" content="assets/revamp-2026/dsa-cover.jpg">
+  <link rel="icon" type="image/png" href="assets/About%20Page/H-LOGO.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#work">Skip to work</a>
+
+<header class="site-header">
+  <a class="logo" href="#" aria-label="Hana Haddad, home"><img src="assets/Logo/logo.png" alt="Hana Haddad"></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="about.html">About</a>
+    <a href="https://www.linkedin.com/in/hanalhaddad/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.behance.net/hanahaddad" target="_blank" rel="noopener">Behance</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Parallax layer 0: scratches drift behind the work -->
+  <div class="decor" aria-hidden="true">
+    <img class="scratch" data-speed="0.4" src="assets/revamp-2026/scratch-1.png" alt="" style="--x:-4%;--y:1330px">
+    <img class="scratch" data-speed="0.4" src="assets/revamp-2026/scratch-2.png" alt="" style="--x:88%;--y:1500px">
+    <img class="scratch" data-speed="0.4" src="assets/revamp-2026/scratch-3.png" alt="" style="--x:-3%;--y:2350px">
+    <img class="scratch" data-speed="0.4" src="assets/revamp-2026/scratch-4.png" alt="" style="--x:80%;--y:2900px">
+    <img class="scratch" data-speed="0.4" src="assets/revamp-2026/scratch-5.png" alt="" style="--x:-2%;--y:3350px">
+  </div>
+
+  <!-- Parallax layer 2: hero moves slower and fades -->
+  <section class="hero" data-speed="0.6" data-fade>
+    <h1 class="hero-title">
+      <span>Hana Haddad is a</span>
+      <span class="role" aria-live="polite"><span class="role-word" id="roleWord">Learning Designer</span></span>
+      <span>based in New York City</span>
+    </h1>
+  </section>
+
+  <section id="work" class="work" aria-label="Selected work">
+    <div class="filters" role="toolbar" aria-label="Filter projects" id="filters"></div>
+    <div class="grid">
+      <div class="col col-a" data-speed="1"></div>
+      <div class="col col-b" data-speed="0.92"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Case study panel (opens over the homepage) -->
+<div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+  <div class="case-inner" id="caseInner"></div>
+</div>
+</body>
+</html>
